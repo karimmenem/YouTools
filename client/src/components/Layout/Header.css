@@ -33,47 +33,18 @@
 }
 
 .logo {
+  display: inline-flex;
+  align-items: center;
   text-decoration: none;
   cursor: pointer;
 }
 
-.youtools-logo {
-  display: flex;
-  flex-direction: column;
-}
-
-.logo-main {
-  display: flex;
-  align-items: center;
-  line-height: 1;
-}
-
-.you-text {
-  font-family: 'Arial Black', sans-serif;
-  font-size: 32px;
-  font-weight: 900;
-  color: #000;
-  margin-right: 4px;
-}
-
-.tools-text {
-  font-family: 'Arial Black', sans-serif;
-  font-size: 26px;
-  font-weight: 900;
-  color: #fff;
-  background: #d32f2f;
-  padding: 4px 8px;
-  border-radius: 8px;
-}
-
-.logo-subtitle {
-  font-family: 'Arial Black', sans-serif;
-  font-size: 12px;
-  font-weight: 900;
-  color: #000;
-  letter-spacing: 3px;
-  margin-top: 2px;
-  margin-left: 2px;
+.header-logo {
+  display: block;
+  width: auto;
+  height: 68px;
+  max-width: 272px;
+  object-fit: contain;
 }
 
 /* CENTER: DESKTOP NAV */
@@ -318,13 +289,9 @@
     padding: 6px 6px;
   }
 
-  .you-text {
-    font-size: 26px;
-  }
-
-  .tools-text {
-    font-size: 20px;
-    padding: 4px 6px;
+  .header-logo {
+    height: 58px;
+    max-width: 232px;
   }
 }
 
@@ -338,6 +305,11 @@
     padding: 10px 16px;
     justify-content: space-between;
     gap: 15px;
+  }
+
+  .header-logo {
+    height: 62px;
+    max-width: 232px;
   }
 
   .desktop-nav {
@@ -381,6 +353,11 @@
     gap: 8px;
   }
 
+  .header-logo {
+    height: 54px;
+    max-width: 190px;
+  }
+
   /* Smaller Actions */
   .header-right {
     gap: 6px;
@@ -401,6 +378,11 @@
 @media (max-width: 360px) {
   .header-main {
     padding: 8px;
+  }
+
+  .header-logo {
+    height: 46px;
+    max-width: 154px;
   }
 
   .action-btn-circle {

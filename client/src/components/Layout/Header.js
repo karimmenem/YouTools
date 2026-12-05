@@ -173,13 +173,11 @@ const Header = () => {
         {/* Left: Logo */}
         <div className="header-left">
           <Link to="/" className="logo">
-            <div className="youtools-logo">
-              <div className="logo-main">
-                <span className="you-text">YOU</span>
-                <span className="tools-text">TOOLS</span>
-              </div>
-              <div className="logo-subtitle">FERRAMENTAS</div>
-            </div>
+            <img
+              className="header-logo"
+              src="/youtools_ferramentas_header.png"
+              alt="YouTools Ferramentas"
+            />
           </Link>
         </div>
 
